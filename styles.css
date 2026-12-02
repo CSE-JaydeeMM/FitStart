@@ -447,3 +447,237 @@ footer {
         font-size: 40px;
     }
 }
+
+
+/* Responsive design for FitStart */
+* {
+    box-sizing: border-box;
+}
+
+img {
+    max-width: 100%;
+}
+
+/* Tablets and smaller screens */
+@media (max-width: 900px) {
+    header {
+        height: auto;
+        padding: 20px;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    nav a {
+        margin-left: 0;
+        padding: 12px;
+    }
+
+    .hero,
+    .workout-hero,
+    .why {
+        flex-direction: column;
+        gap: 25px;
+        padding: 35px 25px;
+    }
+
+    .hero-text,
+    .hero-image,
+    .workout-hero-text,
+    .workout-hero-image,
+    .why-text,
+    .why-image {
+        width: 100%;
+    }
+
+    .hero-text h1,
+    .workout-hero-text h1 {
+        font-size: 40px;
+    }
+
+    .features,
+    .workout-cards,
+    .plan-days {
+        flex-direction: column;
+    }
+
+    .feature-card,
+    .workout-card,
+    .plan-day {
+        width: 100%;
+    }
+
+    .features,
+    .workout-cards {
+        padding: 30px 25px;
+    }
+
+    .plan-day {
+        margin-bottom: 15px;
+    }
+
+    .weekly-plan {
+        margin: 25px;
+        padding: 20px;
+    }
+}
+
+/* Smartphones */
+@media (max-width: 600px) {
+    .logo {
+        font-size: 28px;
+    }
+
+    nav a {
+        font-size: 15px;
+    }
+
+    .hero-text h1,
+    .workout-hero-text h1 {
+        font-size: 32px;
+    }
+
+    .hero-text p,
+    .workout-hero-text p {
+        font-size: 17px;
+    }
+
+    .hero-image img,
+    .workout-hero-image img,
+    .why-image img {
+        height: auto;
+    }
+
+    .feature-card {
+        min-height: 0;
+        padding: 25px;
+    }
+
+    .workout-card img {
+        height: auto;
+    }
+
+    .workout-card-text {
+        padding: 20px;
+    }
+
+    .plan-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .plan-header h2 {
+        font-size: 25px;
+    }
+
+    .why-text h2 {
+        font-size: 30px;
+    }
+}
+
+.goal-error {
+    color: #b91c1c;
+}
+#goal-form:has([aria-invalid="true"]) #goal-message {
+    color: #b91c1c;
+}
+.goal-section {
+    width: calc(100% - 2rem);
+    max-width: 540px;
+    margin: 2rem auto;
+    padding: 1.5rem;
+    box-sizing: border-box;
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+}
+
+#goal-form label {
+    display: block;
+    margin: 0.75rem 0 0.25rem;
+    font-weight: 600;
+}
+
+#goal-form input,
+#goal-form select {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 0.55rem;
+    font: inherit;
+    border: 1px solid #aaa;
+    border-radius: 6px;
+}
+
+#goal-form fieldset {
+    min-width: 0;
+    margin: 0.75rem 0 0;
+    padding: 0.75rem;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+}
+
+#goal-form [aria-invalid="true"] {
+    border-color: #b91c1c;
+}
+
+#goal-form button {
+    margin-top: 1rem;
+    cursor: pointer;
+}
+.goal-section {
+    max-width: none;
+}
+
+#goal-form {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.75rem 1rem;
+}
+
+#goal-form > fieldset {
+    margin: 0;
+}
+
+#goal-form .goal-field > label {
+    margin-top: 0;
+}
+
+#goal-form > button,
+#goal-form > #goal-message {
+    grid-column: 1 / -1;
+}
+
+#goal-form > button {
+    justify-self: start;
+}
+
+#goal-message:empty {
+    display: none;
+}
+
+@media (min-width: 640px) {
+    #goal-form {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    #goal-form > .goal-field:last-of-type {
+        grid-column: 1 / -1;
+    }
+}
+#goal-form .goal-column {
+    display: grid;
+    align-content: start;
+    gap: 0.75rem;
+    min-width: 0;
+}
+
+#goal-form .goal-column > fieldset {
+    margin: 0;
+}
