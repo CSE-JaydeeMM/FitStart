@@ -18,7 +18,7 @@
             <a href="index.html">Home</a>
             <a href="workouts.html">Workouts</a>
             <a href="nutrition.html">Nutrition</a>
-            <a href="#">Tips</a>
+            <a href="tips.html">Tips</a>
         </nav>
     </header>
 
@@ -40,7 +40,74 @@
         </div>
     
     </section>
-
+    <section class="goal-section" id="fitness-goal">
+        <h2>Set Your Fitness Goal</h2>
+        <p>All fields are required.</p>
+        <form id="goal-form">
+            <div class="goal-column">
+                <div class="goal-field">
+                    <label for="full-name">Full name</label>
+                    <input id="full-name" type="text" autocomplete="name" required>
+                </div>
+        
+                <div class="goal-field">
+                    <label for="phone">Phone number</label>
+                    <input id="phone" type="tel" autocomplete="tel"
+                           placeholder="843-555-0123" required>
+                </div>
+        
+                <div class="goal-field">
+                    <label for="email">Email</label>
+                    <input id="email" type="email" autocomplete="email" required>
+                </div>
+        
+                <div class="goal-field">
+                    <label for="gender">Gender</label>
+                    <select id="gender" required>
+                        <option value="">Choose an option</option>
+                        <option>Man</option>
+                        <option>Woman</option>
+                        <option>Nonbinary</option>
+                        <option>Another identity</option>
+                        <option>Prefer not to say</option>
+                    </select>
+                </div>
+            </div>
+        
+            <div class="goal-column">
+                <fieldset>
+                    <legend>Height</legend>
+        
+                    <label for="height-feet">Feet</label>
+                    <input id="height-feet" type="number" min="1" step="1" required>
+        
+                    <label for="height-inches">Inches</label>
+                    <input id="height-inches" type="number" min="0" max="11"
+                           step="1" required>
+                </fieldset>
+        
+                <div class="goal-field">
+                    <label for="weight">Weight (lb)</label>
+                    <input id="weight" type="number" min="0.1" step="any" required>
+                </div>
+            </div>
+        
+            <div class="goal-field">
+                <label for="goal">Fitness goal</label>
+                <select id="goal" required>
+                    <option value="">Choose a goal</option>
+                    <option>Lose fat</option>
+                    <option>Build muscle</option>
+                    <option>Improve endurance</option>
+                    <option>Stay active</option>
+                    <option>Other</option>
+                </select>
+            </div>
+        
+            <button type="submit" class="hero-button">Set My Goal</button>
+            <p id="goal-message" role="status"></p>
+        </form>
+        
     <section class="features">
 
         <div class="feature-card">
@@ -87,6 +154,5 @@
         <p>© 2026 FitStart. All rights reserved.</p>
     </footer>
 
+    <script src="goal-form.js"></script>
 </body>
-
-</html>
